@@ -1,16 +1,15 @@
-STUDYSPACE – INSTALLATION AUF DEM IPHONE
+StudySpace 2.0
+==============
+Dies ist die aktualisierte Website/PWA-Version.
 
-1. Entpacke diesen Ordner auf einem Computer.
-2. Lade den Inhalt des Ordners in ein neues GitHub-Repository hoch.
-3. Öffne im Repository Settings > Pages.
-4. Bei Build and deployment wähle Deploy from a branch.
-5. Wähle Branch main und Ordner /(root), dann Save.
-6. Warte, bis GitHub Pages eine https://...github.io/... Adresse anzeigt.
-7. Öffne diese Adresse auf dem iPhone in Safari.
-8. Tippe auf Teilen > Zum Home-Bildschirm > Hinzufügen.
+Installation/Update über GitHub Pages:
+1. Entpacke StudySpace-2.0.zip.
+2. Öffne dein GitHub-Repository.
+3. Lade die Dateien aus dem Ordner StudySpace direkt in das Hauptverzeichnis des Repositorys hoch und überschreibe die alten Dateien.
+4. Commit changes.
+5. Warte, bis GitHub Pages neu veröffentlicht wurde. Öffne die Website neu bzw. aktualisiere sie.
 
-WICHTIG:
-- Die Seite muss über HTTPS veröffentlicht werden, damit die Installation und Offline-Funktion funktionieren.
-- Die Daten werden lokal im Browser auf diesem Gerät gespeichert. Sie synchronisieren sich nicht automatisch zwischen Geräten.
-- KI-Chat und echte KI-Auswertung von PDFs sind noch nicht angebunden. Die Audio-Vorlesefunktion nutzt die iPhone-Sprachausgabe.
-- Diese Version enthält eine einfache Text-zu-Karteikarten-Funktion; bitte prüfe automatisch erzeugte Karten.
+Hinweise:
+- Bestehende Lerninhalte bleiben normalerweise im lokalen Browser-Speicher erhalten, da derselbe Speichername verwendet wird. Vorher trotzdem eine Sicherung exportieren.
+- KI-Chat und PDF-Auswertung sind weiterhin Platzhalter und benötigen eine sichere Server-Anbindung.
+- Die Website speichert Fächer, Karten, Noten und Termine lokal auf dem Gerät. Mit „Daten exportieren“ kann eine JSON-Sicherung erstellt werden.
